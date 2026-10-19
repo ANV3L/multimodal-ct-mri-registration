@@ -5,5 +5,8 @@
 	.venv/bin/pip install --upgrade pip
 	.venv/bin/pip install -r configs/requirements.txt
 
-fetch: .__INITIALIZATION__.
+.__FETCH_RESOURCES__.: .__INITIALIZATION__.
 	.venv/bin/python src/scripts/fetch_resources.py
+
+fetch: .__FETCH_RESOURCES__.
+
