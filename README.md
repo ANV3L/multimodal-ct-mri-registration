@@ -1,0 +1,5 @@
+# Fetch Data
+
+```
+make fetch
+```
