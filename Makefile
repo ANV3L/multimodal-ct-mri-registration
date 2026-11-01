@@ -10,3 +10,15 @@
 
 fetch: .__FETCH_RESOURCES__.
 
+
+.__GENERATE_PHANTOMS__.: .__FORCE__.
+	.venv/bin/python src/generate_dataset.py
+
+generate_phantoms: .__GENERATE_PHANTOMS__.
+
+init: .__INITIALIZATION__.
+
+.__VIEWER__.: .__FORCE__.
+	.venv/bin/streamlit run src/viewer_app.py
+
+view: .__VIEWER__.
