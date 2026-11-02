@@ -1,0 +1,46 @@
+scope,category,rank,method,value
+easy,"скорость (time_med, с)",1,intensity_mi_fast,0.57985
+easy,"скорость (time_med, с)",2,intensity_mi,2.0014
+easy,"скорость (time_med, с)",3,hybrid_mi_fast,2.99685
+easy,"скорость (time_med, с)",4,hybrid_mi_gated,4.46135
+easy,"скорость (time_med, с)",5,hybrid_mi,4.5108
+easy,"точность (tre_med, вокс.)",1,hybrid_mi,0.400763
+easy,"точность (tre_med, вокс.)",2,hybrid_mi_gated,0.418336
+easy,"точность (tre_med, вокс.)",3,intensity_mi,0.418748
+easy,"точность (tre_med, вокс.)",4,intensity_mi_fast,0.462216
+easy,"точность (tre_med, вокс.)",5,hybrid_mi_fast,0.489246
+easy,E_adj,1,intensity_mi_fast,0.928954
+easy,E_adj,2,intensity_mi,0.445223
+easy,E_adj,3,hybrid_mi_fast,0.313412
+easy,E_adj,4,hybrid_mi_gated,0.229195
+easy,E_adj,5,hybrid_mi,0.228113
+medium,"скорость (time_med, с)",1,intensity_mi_fast,0.7086
+medium,"скорость (time_med, с)",2,intensity_mi,2.07075
+medium,"скорость (time_med, с)",3,hybrid_mi_fast,3.1207
+medium,"скорость (time_med, с)",4,hybrid_mi_gated,4.4965
+medium,"скорость (time_med, с)",5,hybrid_mi,4.50115
+medium,"точность (tre_med, вокс.)",1,hybrid_bspline,0.972814
+medium,"точность (tre_med, вокс.)",2,intensity_mi,1.02656
+medium,"точность (tre_med, вокс.)",3,hybrid_mi_gated,1.02886
+medium,"точность (tre_med, вокс.)",4,hybrid_mi,1.03634
+medium,"точность (tre_med, вокс.)",5,hybrid_mi_fast,1.07872
+medium,E_adj,1,intensity_mi_fast,0.946221
+medium,E_adj,2,intensity_mi,0.503171
+medium,E_adj,3,hybrid_mi_fast,0.363109
+medium,E_adj,4,hybrid_mi_gated,0.27043
+medium,E_adj,5,hybrid_mi,0.269911
+ALL,"точность (tre_med, вокс.)",1,hybrid_bspline,1.11125
+ALL,"точность (tre_med, вокс.)",2,hybrid_mi_gated,1.11292
+ALL,"точность (tre_med, вокс.)",3,hybrid_mi,1.11293
+ALL,"точность (tre_med, вокс.)",4,intensity_mi,1.11294
+ALL,"точность (tre_med, вокс.)",5,hybrid_mi_fast,1.17853
+ALL,E_adj (среднее по уровням),1,intensity_mi_fast,0.625058
+ALL,E_adj (среднее по уровням),2,intensity_mi,0.316131
+ALL,E_adj (среднее по уровням),3,hybrid_mi_fast,0.225507
+ALL,E_adj (среднее по уровням),4,hybrid_mi_gated,0.166542
+ALL,E_adj (среднее по уровням),5,hybrid_mi,0.166008
+ALL,выигрыш TRE на доп. секунду,1,intensity_mi_fast,9.51125
+ALL,выигрыш TRE на доп. секунду,2,intensity_mi,2.82628
+ALL,выигрыш TRE на доп. секунду,3,intensity_ncc,2.2368
+ALL,выигрыш TRE на доп. секунду,4,hybrid_mi_fast,1.95921
+ALL,выигрыш TRE на доп. секунду,5,hybrid_mi,1.33921

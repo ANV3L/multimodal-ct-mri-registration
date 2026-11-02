@@ -1,0 +1,11 @@
+pipeline,steps,overrides,in_run
+none,—,—,True
+feature,feature,—,True
+intensity_mi,intensity_mi,—,True
+intensity_mi_fast,intensity_mi,"sampling=0.05; shrink=(4, 2); smooth=(2.0, 1.0); mi_bins=32",True
+intensity_ncc,intensity_ncc,—,True
+hybrid_mi,feature → intensity_mi,—,True
+hybrid_mi_fast,feature → intensity_mi,"sampling=0.05; shrink=(4, 2); smooth=(2.0, 1.0); mi_bins=32",True
+hybrid_mi_gated,feature_gated → intensity_mi,—,True
+hybrid_ncc,feature → intensity_ncc,—,True
+hybrid_bspline,feature → intensity_mi → bspline_mi,—,True

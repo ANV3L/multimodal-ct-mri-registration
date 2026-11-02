@@ -1,0 +1,73 @@
+{
+  "levels": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "n": 20,
+  "methods": [
+    "none",
+    "feature",
+    "intensity_mi",
+    "intensity_mi_fast",
+    "intensity_ncc",
+    "hybrid_mi",
+    "hybrid_mi_fast",
+    "hybrid_mi_gated",
+    "hybrid_ncc",
+    "hybrid_bspline"
+  ],
+  "quick": false,
+  "volume_size": 128,
+  "success_tol": 2.0,
+  "min_success_rate": 0.8,
+  "config": {
+    "seed": 42,
+    "blob_min_sigma": 2.0,
+    "blob_max_sigma": 6.0,
+    "blob_num_sigma": 5,
+    "blob_threshold": 0.05,
+    "max_keypoints": 300,
+    "patch_half": 8,
+    "n_bins": 16,
+    "ratio_thresh": 0.85,
+    "ransac_iters": 2000,
+    "inlier_thresh": 5.0,
+    "min_inliers": 10,
+    "gate_bins": 32,
+    "gate_stride": 2,
+    "mi_bins": 50,
+    "sampling": 0.2,
+    "max_iter": 200,
+    "shrink": [
+      4,
+      2,
+      1
+    ],
+    "smooth": [
+      2.0,
+      1.0,
+      0.0
+    ],
+    "bspline_mesh": 4,
+    "bspline_iter": 30,
+    "bspline_max_fev": 60,
+    "bspline_sampling": 0.05,
+    "bspline_shrink": [
+      4,
+      2
+    ],
+    "bspline_smooth": [
+      2.0,
+      1.0
+    ],
+    "step_max_s": 60.0
+  },
+  "timings_s": {
+    "preflight_s": 0.27,
+    "sanity_s": 112.45,
+    "benchmark_s": 2025.32,
+    "analysis_s": 0.35,
+    "total_s": 2138.42
+  }
+}

@@ -22,3 +22,8 @@ init: .__INITIALIZATION__.
 	.venv/bin/streamlit run src/viewer_app.py
 
 view: .__VIEWER__.
+
+.__MAIN__.: .__FORCE__.
+	.venv/bin/python src/main.py
+
+main: .__MAIN__.
