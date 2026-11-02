@@ -21,3 +21,9 @@ make generate_phantoms
 ```
 make view
 ```
+
+# start benchmark
+
+```
+make main
+```
