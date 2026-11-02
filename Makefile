@@ -27,3 +27,8 @@ view: .__VIEWER__.
 	.venv/bin/python src/main.py
 
 main: .__MAIN__.
+
+.__PLOT_REPORT__.: .__FORCE__.
+	.venv/bin/python src/plot_report.py
+
+plots: .__PLOT_REPORT__.

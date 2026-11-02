@@ -27,3 +27,9 @@ make view
 ```
 make main
 ```
+
+# generate plots
+
+```
+make plots
+```
