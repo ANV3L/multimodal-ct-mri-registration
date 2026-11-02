@@ -76,7 +76,7 @@ def cached_meta(base_dir: str, idx: int):
 # Боковая панель: данные и выбор пары
 # ----------------------------------------------------------------------
 st.sidebar.header("Данные")
-rel_dir = st.sidebar.text_input("Каталог фантомов (от корня проекта)", value="resources/phantoms")
+rel_dir = st.sidebar.text_input("Каталог фантомов (от корня проекта)", value="resources/phantoms/medium")
 base_dir = (PROJECT_ROOT / rel_dir).resolve()
 base_dir_str = str(base_dir)
 
